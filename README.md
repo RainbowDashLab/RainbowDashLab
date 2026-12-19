@@ -11,8 +11,8 @@ Now when an AI says “fixed,” I ask, **does it still work if I rephrase the q
 
 | 你想做什么 · Your goal | 从这里开始 · Start here |
 | --- | --- |
-| 让一个 AI 排查、修复和验证<br>Debug and verify with one AI | [人机协作与工程验收 · Evidence-Led Engineering](https://github.com/3048213527-collab/evidence-led-engineering)<br>[中文提示词](https://github.com/3048213527-collab/evidence-led-engineering/blob/main/PROMPT.md) · [English prompt](https://github.com/3048213527-collab/evidence-led-engineering/blob/main/PROMPT.en.md) |
-| 用第二个对话独立检查<br>Review a build in a second chat | [双 Codex 交叉验收 · Dual Codex Review](https://github.com/3048213527-collab/dual-codex-review)<br>[漏单案例](https://github.com/3048213527-collab/dual-codex-review/blob/main/docs/EXAMPLE.md) · [Missed order example](https://github.com/3048213527-collab/dual-codex-review/blob/main/docs/EXAMPLE.en.md) |
+| 让一个 AI 排查、修复和验证<br>Debug and verify with one AI | [人机协作与工程验收 · Evidence-Led Engineering](https://github.com/RainbowDashLab/evidence-led-engineering)<br>[中文提示词](https://github.com/RainbowDashLab/evidence-led-engineering/blob/main/PROMPT.md) · [English prompt](https://github.com/RainbowDashLab/evidence-led-engineering/blob/main/PROMPT.en.md) |
+| 用第二个对话独立检查<br>Review a build in a second chat | [双 Codex 交叉验收 · Dual Codex Review](https://github.com/RainbowDashLab/dual-codex-review)<br>[漏单案例](https://github.com/RainbowDashLab/dual-codex-review/blob/main/docs/EXAMPLE.md) · [Missed order example](https://github.com/RainbowDashLab/dual-codex-review/blob/main/docs/EXAMPLE.en.md) |
 
 ## [小云宝更新日志 · Rainbow Dash Engineering Journal](journal/README.md)
 
