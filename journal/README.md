@@ -1,6 +1,6 @@
 # 小云宝更新日志 · Rainbow Dash Engineering Journal
 
-[返回主页 · Profile](../README.md)
+[返回主页 · Profile](../README.md) · [验收方法与示例 · Testing guide](field-guide.md)
 
 从一次失败出发，记录当时看到了什么、改了什么，以及哪些结论还要人来验证。按北京时间归档，只标有证据的时间。每篇选取当天一个重点，首次整理为历史回顾。
 
