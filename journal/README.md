@@ -8,6 +8,7 @@ Each entry starts with a failure, follows the correction and identifies what sti
 
 | 日期 · Date | 复盘 · Field notes | 状态 · Status |
 | --- | --- | --- |
+| 2026-12-20 | [曲线画出来了，标题却读不懂](2026-12-20.md)<br>The curve appeared, but the title was unreadable | 20:59 北京时间 · 已安装，中文显示待复验<br>20:59 UTC+8 · Installed, Chinese labels need another check |
 | 2026-12-19 | [改写通知，周四变成了周日](2026-12-19.md)<br>Thursday became Sunday in a rewrite | 23:51 北京时间 · 实测未通过<br>23:51 UTC+8 · Live test failed |
 | 2026-12-18 | [点了停止，计算什么时候停？](2026-12-18.md)<br>When does computation actually stop? | 受控实验 · 设备停算时间未知<br>Controlled test · Device stop time unknown |
 | 2026-12-17 | [失败发生在测试工具里](2026-12-17.md)<br>The test harness failed first | 测试工具修正 · 保留首次失败<br>Harness corrected · First failure retained |
